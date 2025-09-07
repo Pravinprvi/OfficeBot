@@ -1,0 +1,5 @@
+JOB_AUDIT collects compliance-related activity logs.
+It runs daily at midnight and generates AUDIT_LOGS.csv.
+Responsible team: Compliance Team
+Escalation: compliance@company.com
+

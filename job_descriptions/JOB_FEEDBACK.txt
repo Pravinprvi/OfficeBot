@@ -1,0 +1,5 @@
+JOB_FEEDBACK consolidates daily customer survey results.
+It runs at 11 PM and generates CUSTOMER_FEEDBACK.csv.
+Responsible team: Support Team
+Escalation: support_ops@company.com
+

@@ -1,0 +1,5 @@
+JOB_PAYROLL calculates employee salaries and deductions.
+It runs monthly on the 28th and generates PAYROLL.txt.
+Responsible team: Payroll Team
+Escalation: payroll_support@company.com
+

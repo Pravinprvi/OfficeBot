@@ -1,0 +1,5 @@
+JOB_INV_02 updates and reconciles warehouse stock details.
+It runs every 4 hours and produces INVENTORY.txt.
+Responsible team: Supply Chain Team
+Escalation: supply_chain@company.com
+

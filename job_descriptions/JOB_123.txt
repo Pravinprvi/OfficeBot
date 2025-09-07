@@ -1,0 +1,5 @@
+JOB_123 validates and processes risk exposure data.
+It runs hourly and produces REPORT123.txt.
+Responsible team: Risk Team
+Escalation: risk_ops@company.com
+

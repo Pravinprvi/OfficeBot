@@ -1,0 +1,5 @@
+JOB_HR_LOAD processes HR master data updates.
+It runs nightly at 1 AM and generates HR_DATA.csv.
+Responsible team: HR Team
+Escalation: hr_support@company.com
+

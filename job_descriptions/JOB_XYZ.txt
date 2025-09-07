@@ -1,0 +1,6 @@
+JOB_XYZ generates the daily finance reports.
+It runs twice a day at 6 AM and 6 PM through Control-M.
+Source data: Finance DB, Output: ABCD.csv
+Responsible team: Finance Team
+Escalation: finance_support@company.com
+

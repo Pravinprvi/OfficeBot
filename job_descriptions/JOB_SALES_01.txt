@@ -1,0 +1,5 @@
+JOB_SALES_01 compiles sales data from CRM and billing systems.
+It runs daily at 7 AM and produces SALES.csv.
+Responsible team: Sales Team
+Escalation: sales_ops@company.com
+
